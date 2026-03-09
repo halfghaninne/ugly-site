@@ -1,0 +1,83 @@
+body {
+    background-image: url("./assets/slow.gif");
+    background-size: cover;
+}
+
+.flex-container {
+    height: 100vh;
+    text-align: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    /* font-weight: <weight>; */
+    font-style: normal;
+}
+
+.planet-image {
+    position: absolute;
+}
+
+.earth {
+    top: 35%;
+    left: 5%;
+}
+
+.mars {
+    top: 30px;
+    left: 100px;
+    img {
+        height: 120px;
+    }
+}
+
+.mercury {
+    bottom: 200px;
+    right: 50px;
+}
+
+.neptune {
+    left: 20%;
+    bottom: 100px;
+}
+
+.saturn {
+    left: 50%;
+    top: 20%;
+}
+
+.spin-text {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 
+        1px 1px 0px #023E8a, 
+        2px 2px 0px #0077b6, 
+        3px 3px 0px #0096c7, 
+        4px 4px 0px #00b4d8, 
+        5px 5px 0px #90e0ef;
+    transform: rotateY(0deg);
+    transform-style: preserve-3d;
+    animation: spin-3d 4s infinite linear;
+}
+
+.pluto {
+    right: 8%;
+    top: 10%;
+    img {
+        height: 80px;
+    }
+}
+
+
+@keyframes spin-3d {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
